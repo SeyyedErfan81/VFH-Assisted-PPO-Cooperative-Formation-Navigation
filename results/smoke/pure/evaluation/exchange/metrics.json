@@ -1,0 +1,16 @@
+{
+  "provenance": "new evaluation; not original paper data",
+  "checkpoint": "results/smoke/pure/policy.npz",
+  "mode": "pure",
+  "scenario": "exchange",
+  "seed": 42,
+  "duration_s": 9.9,
+  "env_steps": 99,
+  "agent_steps": 594,
+  "success": false,
+  "collision": true,
+  "return_sum": 25.936593051413713,
+  "mean_formation_error_m": 1.0040907913315518,
+  "minimum_clearance_m": 0.40151667076371406,
+  "mean_final_goal_error_m": 47.099360416915054
+}

@@ -1,0 +1,27 @@
+section,parameter,symbol,value,unit,source
+PPO,Discount factor,gamma,0.99,,Table 1
+PPO,GAE coefficient,lambda,0.95,,Table 1
+PPO,Clipping coefficient,epsilon,0.15,,Table 1
+PPO,Entropy coefficient,c_e,0.01,,Table 1
+PPO,Value function coefficient,c_v,0.5,,Table 1
+PPO,Actor learning rate,LR_actor,0.0003,,Table 1
+PPO,Critic learning rate,LR_critic,0.0001,,Table 1
+PPO,Rollout horizon,T,256,steps,Table 1
+PPO,Optimization epochs,N_epoch,4,,Table 1
+PPO,Batch size,N_batch,256,,Table 1
+PPO,Gradient clipping norm,grad_max,0.5,,Table 1
+PPO,Optimizer,,Adam,,Table 1
+Network,Actor hidden layers,,"[128, 128]",,Table 1
+Network,Critic hidden layers,,"[128, 128]",,Table 1
+Network,Activation,,"ReLU hidden, tanh action",,Table 1
+Environment,Number of agents,N,3,agents,Table 1
+Environment,Formation side,s,3,m,Table 1
+Environment,Sensor range,r_s,10,m,Table 1
+VFH,Decay factor,tau,1,,Table 1
+VFH,Goal alignment weight,alpha,1,,Table 1
+VFH,Occupancy weight,beta,0.8,,Table 1
+Hybrid,Linear control weight,kappa_v,0.5,,Table 1
+Hybrid,Angular control weight,kappa_w,0.5,,Table 1
+Observation,LiDAR beams,K,18,beams,Section 4.1
+Observation,Frontal field of view,FoV,180,degrees,Section 4.1
+Observation,Observation dimension,,29,features,Section 3.1

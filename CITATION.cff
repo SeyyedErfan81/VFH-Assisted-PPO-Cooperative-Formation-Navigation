@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the associated paper if you use this research implementation."
+title: "VFH-Assisted Proximal Policy Optimization for Cooperative Formation Navigation"
+type: software
+authors:
+  - family-names: Alizad
+    given-names: Meysam
+  - family-names: Hosseini
+    given-names: Seyyed Erfan
+  - family-names: Nobahari
+    given-names: Hadi
+version: 0.1.0
+preferred-citation:
+  type: conference-paper
+  title: "VFH-Assisted Proximal Policy Optimization for Cooperative Formation Navigation"
+  authors:
+    - family-names: Alizad
+      given-names: Meysam
+    - family-names: Hosseini
+      given-names: Seyyed Erfan
+    - family-names: Nobahari
+      given-names: Hadi
+  conference:
+    name: "The 24th International Conference of Iranian Aerospace Society"
+  year: 2027

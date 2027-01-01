@@ -1,0 +1,16 @@
+{
+  "provenance": "new evaluation; not original paper data",
+  "checkpoint": "results/smoke/hybrid/policy.npz",
+  "mode": "hybrid",
+  "scenario": "exchange",
+  "seed": 42,
+  "duration_s": 10.0,
+  "env_steps": 100,
+  "agent_steps": 600,
+  "success": false,
+  "collision": false,
+  "return_sum": 173.33786243035541,
+  "mean_formation_error_m": 0.23661117451628264,
+  "minimum_clearance_m": 2.423942216250046,
+  "mean_final_goal_error_m": 35.70084588562734
+}

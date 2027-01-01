@@ -1,0 +1,3 @@
+method,reported_interaction_steps,source
+Pure PPO self-exploration,2457600,Section 6.4
+VFH-assisted PPO,1187840,Section 6.4
